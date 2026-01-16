@@ -9,7 +9,7 @@ def fix_mojibake(text: str) -> str:
     except (UnicodeDecodeError, UnicodeEncodeError):
         pass
 
-    # Extra: fixa vanliga rester som ibland blir kvar
+    # ersätt vanliga felaktiga tecken
     return (text.replace("â€”", "—")
                 .replace("â€“", "–")
                 .replace("â€˜", "‘")

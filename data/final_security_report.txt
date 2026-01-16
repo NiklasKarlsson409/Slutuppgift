@@ -4,3 +4,10 @@ Thu, Jan  8, 2026  8:58:21 AM - Linux-kontroll klar.
 2026-01-08 09:37:33 - VARNING – Riskabel Windows-tjänst upptäckt: RemoteRegistry (Remote Registry) Status=Stopped
 2026-01-08 09:37:33 - VARNING – Riskabel Windows-tjänst upptäckt: Spooler (Print Spooler) Status=Running
 2026-01-08 09:37:33 - Windows-kontroll klar.
+2026-01-16 15:33:42 - VARNING – Riskabel Windows-tjänst upptäckt: RemoteRegistry (Remote Registry) Status=Stopped
+2026-01-16 15:33:42 - VARNING – Riskabel Windows-tjänst upptäckt: Spooler (Print Spooler) Status=Running
+2026-01-16 15:33:42 - Windows-kontroll klar.
+2026-01-16 15:40:57 - VARNING – Riskabel Windows-tjänst upptäckt: RemoteRegistry (Remote Registry) Status=Stopped
+2026-01-16 15:40:57 - VARNING – Riskabel Windows-tjänst upptäckt: Spooler (Print Spooler) Status=Running
+2026-01-16 15:40:57 - Windows-kontroll klar.
+2026-01-16 15:46:06 - Linux-kontroll klar.
